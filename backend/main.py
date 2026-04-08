@@ -13,6 +13,10 @@ class ChatResponse(BaseModel):
     emotion: str
     sentiment: float
 
+@app.get("/health")
+async def health_check():
+    return {"status": "alive"}
+
 @app.post("/api/chat", response_model=ChatResponse)
 async def chat(req: ChatRequest):
     text = req.text.lower()
