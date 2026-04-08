@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mental Health Support</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="chat-header">
+            <div class="bot-avatar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM15.5 10.5C16.33 10.5 17 11.17 17 12C17 12.83 16.33 13.5 15.5 13.5C14.67 13.5 14 12.83 14 12C14 11.17 14.67 10.5 15.5 10.5ZM8.5 10.5C9.33 10.5 10 11.17 10 12C10 12.83 9.33 13.5 8.5 13.5C7.67 13.5 7 12.83 7 12C7 11.17 7.67 10.5 8.5 10.5ZM12 18C9.58 18 7.55 16.5 6.64 14.41C6.45 13.98 6.77 13.5 7.23 13.5H16.77C17.23 13.5 17.55 13.98 17.36 14.41C16.45 16.5 14.42 18 12 18Z" fill="#ffffff"/>
+                </svg>
+            </div>
+            <div class="header-info">
+                <h1>Support Companion</h1>
+                <span class="status-indicator">Online and ready to listen</span>
+            </div>
+        </header>
+
+        <main class="chat-window" id="chat-window">
+            <div class="empty-state" id="empty-state">
+                <p>Hello! I'm here to listen, support, and help you navigate your feelings.</p>
+                <p class="subtitle">Try typing how you are feeling today.</p>
+            </div>
+            <div class="message-list" id="message-list">
+                <!-- Messages will be injected here dynamically -->
+            </div>
+        </main>
+
+        <footer class="chat-input-container">
+            <form id="chat-form" class="chat-form">
+                <button type="button" id="mic-button" title="Speak">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.3 11C17.3 14 14.76 16.1 12 16.1C9.24 16.1 6.7 14 6.7 11H5C5 14.41 7.72 17.23 11 17.72V21H13V17.72C16.28 17.23 19 14.41 19 11H17.3Z" fill="currentColor"/>
+                    </svg>
+                </button>
+                <input type="text" id="message-input" placeholder="Type or speak how you're feeling..." autocomplete="off">
+                <button type="submit" id="send-button" disabled>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </form>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
